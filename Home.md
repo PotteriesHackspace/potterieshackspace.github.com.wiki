@@ -20,16 +20,24 @@ In the mean time you can come and visit us every Tuesday from 19:00 until late a
 
 *Advertising over, now onto the stuff you want to know. *
 ## Whats going on?
-+**Upcoming Events** - <Add link to our website> Check out our website
-+**News** - Our highlights reel, post your successes here for a digital high five!
-+**Projects** - What are you making, what do you want to make, see if someone wants in on the fun.
-+**Members** - <Dont know if you guys want this here> Who's who in the zoo!
+**Upcoming Events** - <Add link to our website> Check out our website
+
+**News** - Our highlights reel, post your successes here for a digital high five!
+
+**Projects** - What are you making, what do you want to make, see if someone wants in on the fun.
+
+**Members** - <Dont know if you guys want this here> Who's who in the zoo!
 
 
 ## Whats in the box:
-+**The library** <add link to another page> - Here's a list of home made How To Guides and documentation, edit it or add to the collection. <First thing I''m going to add is editing this wiki>
-+**Infrastructure** - List of inhouse projects to improve our hackspace, tables, storage, lighting, power etc.
-+**Equipment** - A rough list of tools we have.
-+**House keeping** - Lets keep the place clean and tidy, here's some of the jobs that need doing.
-+**Procurement** - You want something for the space, see if others will help you make or source it.
-+**Consumables** - Stuff everybody uses and would like on hand, if we're running low maybe you can donate some.
+**The library** <add link to another page> - Here's a list of home made How To Guides and documentation, edit it or add to the collection. <First thing I''m going to add is editing this wiki>
+
+**Infrastructure** - List of inhouse projects to improve our hackspace, tables, storage, lighting, power etc.
+
+**Equipment** - A rough list of tools we have.
+
+**House keeping** - Lets keep the place clean and tidy, here's some of the jobs that need doing.
+
+**Procurement** - You want something for the space, see if others will help you make or source it.
+
+**Consumables** - Stuff everybody uses and would like on hand, if we're running low maybe you can donate some.
